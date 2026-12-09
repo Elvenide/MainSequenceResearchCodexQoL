@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" alt="Elvenide's Research & Codex QoL" width="128" height="128" />
+</p>
+
 # Elvenide's Research & Codex QoL
 
 **Elvenide's Research & Codex QoL** is a menu quality-of-life mod for **Main Sequence** adding live search bars to the Research and Codex/Help screens plus drag-and-drop research queue reordering, built with UE4SS Lua.
